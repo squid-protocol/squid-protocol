@@ -8,6 +8,8 @@ enough and the interesting part is finding the right abstraction.
 
 📧 **[joe@gitgalaxy.io](mailto:joe@gitgalaxy.io)** · open to R&D contracts, modernization work, and commercial licensing of GitGalaxy
 
+**[About me](https://gitgalaxy.io/about/) · [Hacker News](https://news.ycombinator.com/user?id=joe-esquibel) · [YouTube](https://www.youtube.com/@squid-protocol) · [LinkedIn](https://www.linkedin.com/in/joe-esquibel-87466347)**
+
 ---
 
 ## [GitGalaxy](https://github.com/squid-protocol/gitgalaxy): BLAST for source code
@@ -46,7 +48,7 @@ We also pre-registered a test of whether code structure predicts defects. [It do
 How much of the original game's design survives when DOOM is ported to another language? GitGalaxy mapped
 linuxdoom's 16 parts (777 functions, 1,605 calls), then measured 16 programs against a shuffled baseline. The Scheme
 and Go translations kept as much of the wiring as the closest C copy. Java, Kotlin and C# kept none. It's one example
-of GitGalaxy mapping how code is wired together. [Read the study](https://github.com/squid-protocol/gitgalaxy/blob/main/docs/wiki/museum-of-code/teardown-of-doom.md).
+of GitGalaxy mapping how code is wired together. [Read the study](https://github.com/squid-protocol/gitgalaxy/blob/main/docs/wiki/museum-of-code/teardown-of-doom.md) · [the doom-dna repository](https://github.com/squid-protocol/doom-dna) · [Hacker News discussion](https://news.ycombinator.com/item?id=50339183) · [Adafruit write-up](https://blog.adafruit.com/2026/11/03/dooms-dna-how-modern-code-keeps-its-family-resemblance).
 
 ## Current R&D: CICS and COBOL to Java, with the evidence
 
